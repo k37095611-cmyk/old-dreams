@@ -1,0 +1,1415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Heart health, retirement tax breaks, RV travel, walking benefits, photography hobbies, and crypto travel for seniors 50+">
+    <meta name="keywords" content="heart health seniors, retiree tax breaks 2025, RV road trips, walking benefits 50+, photography hobby, crypto travel payments">
+    <title>Senior Life Hub - Heart Health, Retirement, Travel & More for 50+</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #1e5a96;
+            --primary-light: #2d7ab4;
+            --secondary: #2d8f5f;
+            --secondary-light: #42a876;
+            --accent: #0891b2;
+            --background: #f8fafb;
+            --text: #1f2937;
+            --text-light: #6b7280;
+            --border: #e5e7eb;
+            --white: #ffffff;
+            --success: #10b981;
+            --radius: 12px;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            font-size: 16px;
+            line-height: 1.6;
+            color: var(--text);
+            background-color: var(--background);
+        }
+
+        /* Accessibility */
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+
+        /* Header & Navigation */
+        header {
+            position: sticky;
+            top: 0;
+            background-color: var(--white);
+            border-bottom: 2px solid var(--border);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            z-index: 100;
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1.25rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            text-decoration: none;
+            white-space: nowrap;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .nav-links a {
+            font-size: 1rem;
+            font-weight: 500;
+            color: var(--text);
+            text-decoration: none;
+            padding: 0.5rem 0;
+            border-bottom: 3px solid transparent;
+            transition: all 0.3s ease;
+        }
+
+        .nav-links a:hover,
+        .nav-links a:focus {
+            border-bottom-color: var(--secondary);
+            color: var(--secondary);
+            outline: none;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: var(--white);
+            padding: 4rem 1.25rem;
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .hero-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            margin-bottom: 2rem;
+            line-height: 1.6;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-button {
+            background-color: var(--secondary);
+            color: var(--white);
+            border: none;
+            padding: 1rem 2rem;
+            font-size: 1.125rem;
+            font-weight: 600;
+            border-radius: var(--radius);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .cta-button:hover,
+        .cta-button:focus {
+            background-color: var(--secondary-light);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 16px rgba(45, 143, 95, 0.3);
+            outline: 2px solid var(--white);
+        }
+
+        /* Main Content */
+        main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.25rem;
+        }
+
+        section {
+            margin-bottom: 3rem;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+
+        /* Cards Grid */
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .card {
+            background-color: var(--white);
+            border: 2px solid var(--border);
+            border-radius: var(--radius);
+            padding: 1.5rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        }
+
+        .card:hover,
+        .card:focus-within {
+            border-color: var(--secondary);
+            box-shadow: 0 8px 20px rgba(45, 143, 95, 0.15);
+            transform: translateY(-4px);
+        }
+
+        .card h3 {
+            font-size: 1.25rem;
+            color: var(--primary);
+            margin-bottom: 0.75rem;
+            font-weight: 600;
+        }
+
+        .card p {
+            color: var(--text-light);
+            margin-bottom: 1rem;
+            line-height: 1.6;
+            font-size: 1rem;
+        }
+
+        .card-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+        }
+
+        .card-trigger {
+            background: none;
+            border: none;
+            padding: 0;
+            cursor: pointer;
+            width: 100%;
+            text-align: left;
+        }
+
+        /* Modals */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            z-index: 1000;
+            align-items: center;
+            justify-content: center;
+            padding: 1rem;
+        }
+
+        .modal.active {
+            display: flex;
+        }
+
+        .modal-content {
+            background-color: var(--white);
+            border-radius: var(--radius);
+            padding: 2rem;
+            max-width: 2200px;
+            max-height: 100vh;
+            overflow-y: auto;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+            position: relative;
+            animation: slideIn 0.3s ease;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 1.5rem;
+            right: 1.5rem;
+            background: none;
+            border: none;
+            font-size: 1.75rem;
+            cursor: pointer;
+            color: var(--text);
+            padding: 0.5rem;
+            transition: color 0.3s ease;
+        }
+
+        .modal-close:hover,
+        .modal-close:focus {
+            color: var(--primary);
+            outline: 2px solid var(--primary);
+        }
+
+        .modal h2 {
+            font-size: 1.75rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+            margin-top: 0;
+            padding-right: 2rem;
+        }
+
+        .modal h3 {
+            font-size: 1.25rem;
+            color: var(--secondary);
+            margin-top: 1.5rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .modal p {
+            color: var(--text-light);
+            line-height: 1.8;
+            margin-bottom: 1rem;
+        }
+
+        .modal-image {
+            width: 100%;
+            max-height: 400px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Signup Modal */
+        #signupModal {
+            display: none;
+        }
+
+        #signupModal.active {
+            display: flex;
+        }
+
+        .modal-form {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form-group label {
+            font-weight: 600;
+            font-size: 1rem;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .form-group input {
+            padding: 0.75rem;
+            border: 2px solid var(--border);
+            border-radius: 6px;
+            font-size: 1rem;
+            font-family: inherit;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-group input:focus {
+            outline: none;
+            border-color: var(--secondary);
+            box-shadow: 0 0 0 3px rgba(45, 143, 95, 0.1);
+        }
+
+        .form-submit {
+            background-color: var(--secondary);
+            color: var(--white);
+            padding: 1rem;
+            border: none;
+            border-radius: 6px;
+            font-size: 1.125rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .form-submit:hover,
+        .form-submit:focus {
+            background-color: var(--secondary-light);
+            transform: translateY(-2px);
+            outline: 2px solid var(--primary);
+        }
+
+        .form-signin-link {
+            text-align: center;
+            font-size: 1rem;
+            color: var(--text-light);
+        }
+
+        .form-signin-link a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        .form-signin-link a:hover,
+        .form-signin-link a:focus {
+            color: var(--secondary);
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary);
+            color: var(--white);
+            padding: 2rem 1.25rem;
+            margin-top: 4rem;
+            text-align: center;
+        }
+
+        footer nav {
+            justify-content: center;
+            margin-bottom: 1.5rem;
+            padding: 0;
+        }
+
+        footer a {
+            color: var(--white);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        footer a:hover,
+        footer a:focus {
+            color: var(--accent);
+            text-decoration: underline;
+        }
+
+        .footer-bottom {
+            font-size: 0.95rem;
+            opacity: 0.9;
+            margin-top: 1rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero p {
+                font-size: 1.1rem;
+            }
+
+            .section-title {
+                font-size: 1.75rem;
+            }
+
+            .cards-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .nav-links {
+                gap: 1rem;
+            }
+
+            .modal-content {
+                padding: 1.5rem;
+                margin: 0 1rem;
+            }
+
+            .modal h2 {
+                font-size: 1.5rem;
+            }
+        }
+
+        /* Focus visible for keyboard navigation */
+        :focus-visible {
+            outline: 2px solid var(--secondary);
+            outline-offset: 2px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <a href="/" class="logo">🏥 Senior Life Hub</a>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="signin.html" class="cta-button" style="margin: 0;">Sign In</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Senior Life Hub</h1>
+            <p>Practical advice for heart health, retirement savings, travel adventures, fitness after 50, photography hobbies, and crypto travel</p>
+            <button class="cta-button" onclick="openSignupModal()">Get Started Today</button>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Heart Health Section -->
+        <section>
+            <h2 class="section-title">❤️ Heart Health Tips</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <button class="card-trigger" onclick="openModal('modal1')">
+                        <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=400&h=200&fit=crop" alt="Blood pressure monitoring" class="card-image">
+                        <h3>Managing Blood Pressure</h3>
+                        <p>Learn effective strategies to keep your blood pressure in a healthy range.</p>
+                    </button>
+                </div>
+                <div class="card">
+                    <button class="card-trigger" onclick="openModal('modal2')">
+                        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400&h=200&fit=crop" alt="Healthy food" class="card-image">
+                        <h3>Cholesterol Control Diet</h3>
+                        <p>Discover heart-healthy foods that lower cholesterol naturally.</p>
+                    </button>
+                </div>
+                <div class="card">
+                    <button class="card-trigger" onclick="openModal('modal3')">
+                        <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=400&h=200&fit=crop" alt="Senior walking" class="card-image">
+                        <h3>Heart-Healthy Exercise</h3>
+                        <p>Safe and effective exercise routines designed for heart health.</p>
+                    </button>
+                </div>
+                <div class="card">
+                    <button class="card-trigger" onclick="openModal('modal4')">
+                        <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=400&h=200&fit=crop" alt="Meditation" class="card-image">
+                        <h3>Stress Reduction Techniques</h3>
+                        <p>Mindfulness and relaxation methods to reduce cardiovascular stress.</p>
+                    </button>
+                </div>
+                <div class="card">
+                    <button class="card-trigger" onclick="openModal('modal5')">
+                        <img src="https://static.vecteezy.com/system/resources/previews/027/668/923/non_2x/check-alert-and-uncheck-exclamation-point-caution-alarm-danger-sign-vector.jpg" alt="Heart checkup" class="card-image">
+                        <h3>Warning Signs Checklist</h3>
+                        <p>Know the critical warning signs of heart problems to watch for.</p>
+                    </button>
+                </div>
+                <div class="card">
+                    <button class="card-trigger" onclick="openModal('modal6')">
+                        <img src="https://mobisoftinfotech.com/resources/wp-content/uploads/2018/09/Understanding-How-Pharmacist-Interventions-Improve-Medication-Adherence-Banner.png" alt="Medication" class="card-image">
+                        <h3>Medication Adherence</h3>
+                        <p>Best practices for managing heart medications safely and effectively.</p>
+                    </button>
+                </div>
+                <div class="card">
+                    <button class="card-trigger" onclick="openModal('modal7')">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTD5HBIQf8x0WRc_l_Gx7wfNZx6WkT1k0Oxnw&s" alt="Doctor checkup" class="card-image">
+                        <h3>Annual Checkup Guide</h3>
+                        <p>What to expect and how to prepare for your annual heart exam.</p>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tax Breaks Section -->
+        <section>
+            <h2 class="section-title">💰 Tax Breaks for Retirees</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <button class="card-trigger" onclick="openModal('modal8')">
+                        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4BqZtjbkEpZH99SL97XThf7s02risJlrBGNWXpEvLRrvWaHsShfNsXZXTrZ2t87zxKbPiA55foX5mNBlq5YEvdLqpkPs8pO6KwZVE94uljo6NJqQqlmEZ4EdCHzXeKSC8LDPKzl5uSRyRecbHv-LirptQ55ihk-q0-nQ7HinpcT0_GRGwAaWVUBf3E9-L/w1200-h700-rw/Standard%20Deduction%20for%20AY%202025-26.webp" alt="Tax forms" class="card-image">
+                        <h3>Standard Deduction 2025</h3>
+                        <p>Maximum deductions available for retirees in the current tax year.</p>
+                    </button>
+                </div>
+                <div class="card">
+                    <button class="card-trigger" onclick="openModal('modal9')">
+                        <img src="https://www.mahaswayam.in/wp-content/uploads/2025/01/Say-Goodbye-to-Taxes-on-Social-Security-Benefits-in-2025-Know-Which-States-Are-Free-from-Taxation.jpg" alt="Social security" class="card-image">
+                        <h3>Social Security Taxation</h3>
+                        <p>Understanding how Social Security benefits are taxed.</p>
+                    </button>
+                </div>
+                <div class="card">
+                    <button class="card-trigger" onclick="openModal('modal10')">
+                        <img src="https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/blte64a81a0f86563a7/68af2558f1198d667043c19d/roth-ira-conversion.jpg?width=1280&auto=webp&quality=80&disable=upscale" alt="Investment planning" class="card-image">
+                        <h3>Roth IRA Conversions</h3>
+                        <p>Strategic conversions for tax-free retirement income growth.</p>
+                    </button>
+                </div>
+                <div class="card">
+                    <button class="card-trigger" onclick="openModal('modal11')">
+                        <img src="https://assets-news.housing.com/news/wp-content/uploads/2022/01/12153526/Property-Tax-shutterstock_1060261916-1200x700-compressed.jpg" alt="House" class="card-image">
+                        <h3>Property Tax Relief</h3>
+                        <p>Senior programs to reduce your property tax burden.</p>
+                    </button>
+                </div>
+                <div class="card">
+                    <button class="card-trigger" onclick="openModal('modal12')">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPtfxjgMFCyEg9cyaXo31EPYaV9mdLuD-nKQ&s" alt="Medical bills" class="card-image">
+                        <h3>Medical Expense Deductions</h3>
+                        <p>Deducting qualified medical costs from your taxes.</p>
+                    </button>
+                </div>
+                <div class="card">
+                    <button class="card-trigger" onclick="openModal('modal13')">
+                        <img src="https://i2-prod.dailyrecord.co.uk/article35885056.ece/ALTERNATES/s1200/27_Happy-mature-couple-using-laptop.jpg" alt="Benefits" class="card-image">
+                        <h3>Senior Credit Benefits</h3>
+                        <p>Available credits to maximize your retirement tax returns.</p>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- RV Travel Section -->
+        <section>
+            <h2 class="section-title">🚐 RV Travel & Retirement Road Trips</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <button class="card-trigger" onclick="openModal('modal14')">
+                        <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=400&h=200&fit=crop" alt="Road trip" class="card-image">
+                        <h3>Best RV Routes USA</h3>
+                        <p>Scenic and memorable road trip routes for retirees across America.</p>
+                    </button>
+                </div>
+                <div class="card">
+                    <button class="card-trigger" onclick="openModal('modal15')">
+                        <img src="https://www.bankrate.com/2022/07/19185115/Should-you-buy-or-rent-an-RV.jpg" alt="RV comparison" class="card-image">
+                        <h3>RV Rental vs Buying</h3>
+                        <p>Compare costs and benefits of renting versus purchasing an RV.</p>
+                    </button>
+                </div>
+                <div class="card">
+                    <button class="card-trigger" onclick="openModal('modal16')">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=200&fit=crop" alt="National parks" class="card-image">
+                        <h3>National Park Camping</h3>
+                        <p>Ultimate guide to RV camping in America's national parks.</p>
+                    </button>
+                </div>
+                <div class="card">
+                    <button class="card-trigger" onclick="openModal('modal17')">
+                        <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=400&h=200&fit=crop" alt="RV maintenance" class="card-image">
+                        <h3>RV Maintenance Tips</h3>
+                        <p>Keep your RV running smoothly with essential maintenance advice.</p>
+                    </button>
+                </div>
+                <div class="card">
+                    <button class="card-trigger" onclick="openModal('modal18')">
+                        <img src="https://images.unsplash.com/photo-1521295121783-8a321d551ad2?w=400&h=200&fit=crop" alt="Budget planning" class="card-image">
+                        <h3>Road Trip Budgeting</h3>
+                        <p>Plan your RV adventure with smart budgeting strategies.</p>
+                    </button>
+                </div>
+                <div class="card">
+                    <button class="card-trigger" onclick="openModal('modal19')">
+                        <img src="https://montemlife.com/cdn/shop/articles/Winter_Bambi.jpg?v=1698276813" alt="Winter RV" class="card-image">
+                        <h3>Winter RV Living</h3>
+                        <p>Prepare your RV for cold weather travel and winter living.</p>
+                    </button>
+                </div>
+                <div class="card">
+                    <button class="card-trigger" onclick="openModal('modal20')">
+                        <img src="https://topolo-rv.com/wp-content/uploads/2023/02/Caravans-trailer-rv.jpg" alt="Group caravans" class="card-image">
+                        <h3>Group RV Caravans</h3>
+                        <p>Join organized group travel experiences and make new friends.</p>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Walking Benefits Section -->
+        <section>
+            <h2 class="section-title">🚶 Walking Benefits After 50</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <button class="card-trigger" onclick="openModal('modal21')">
+                        <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=400&h=200&fit=crop" alt="Steps goal" class="card-image">
+                        <h3>Daily Step Goals 50+</h3>
+                        <p>Recommended daily step counts and walking targets for seniors.</p>
+                    </button>
+                </div>
+                <div class="card">
+                    <button class="card-trigger" onclick="openModal('modal22')">
+                        <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=400&h=200&fit=crop" alt="Walking vs running" class="card-image">
+                        <h3>Walking vs Running Benefits</h3>
+                        <p>Why walking is an excellent low-impact fitness choice for seniors.</p>
+                    </button>
+                </div>
+                <div class="card">
+                    <button class="card-trigger" onclick="openModal('modal23')">
+                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=200&fit=crop" alt="Walking shoes" class="card-image">
+                        <h3>Proper Walking Shoes</h3>
+                        <p>Choosing the right footwear for comfortable and safe walking.</p>
+                    </button>
+                </div>
+                <div class="card">
+                    <button class="card-trigger" onclick="openModal('modal24')">
+                        <img src="https://static.toiimg.com/thumb/msid-125536566,width-1280,height-720,resizemode-4/125536566.jpg" alt="Interval training" class="card-image">
+                        <h3>Interval Walking Training</h3>
+                        <p>Advanced walking techniques to boost fitness and endurance.</p>
+                    </button>
+                </div>
+                <div class="card">
+                    <button class="card-trigger" onclick="openModal('modal25')">
+                        <img src="https://media.cnn.com/api/v1/images/stellar/prod/220530142547-seniors-walking-stock.jpg?c=original" alt="Walking group" class="card-image">
+                        <h3>Walking Groups Community</h3>
+                        <p>Find local walking groups and connect with like-minded seniors.</p>
+                    </button>
+                </div>
+                <div class="card">
+                    <button class="card-trigger" onclick="openModal('modal26')">
+                        <img src="https://static.vecteezy.com/system/resources/thumbnails/021/296/399/small/collection-of-home-gym-workout-during-the-covid-lockdown-flat-style-illustration-of-diverse-people-doing-exercise-indoors-with-dumbbells-weights-vector.jpg" alt="Fitness tracker" class="card-image">
+                        <h3>Tracking Fitness Progress</h3>
+                        <p>Tools and methods to monitor your walking and overall fitness.</p>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Photography Hobby Section -->
+        <section>
+            <h2 class="section-title">📸 Photography as a Hobby</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <button class="card-trigger" onclick="openModal('modal27')">
+                        <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=400&h=200&fit=crop" alt="Camera" class="card-image">
+                        <h3>Best Cameras Under $500</h3>
+                        <p>Top affordable camera options perfect for senior photographers.</p>
+                    </button>
+                </div>
+                <div class="card">
+                    <button class="card-trigger" onclick="openModal('modal28')">
+                        <img src="https://i.ytimg.com/vi/_ZYGsx1i5L8/maxresdefault.jpg" alt="Smartphone photography" class="card-image">
+                        <h3>Smartphone Photography Tips</h3>
+                        <p>Master mobile photography with simple techniques and tricks.</p>
+                    </button>
+                </div>
+                <div class="card">
+                    <button class="card-trigger" onclick="openModal('modal29')">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=200&fit=crop" alt="Nature photography" class="card-image">
+                        <h3>Nature Photography Spots</h3>
+                        <p>Discover the most scenic locations for stunning nature shots.</p>
+                    </button>
+                </div>
+                <div class="card">
+                    <button class="card-trigger" onclick="openModal('modal30')">
+                        <img src="https://images.unsplash.com/photo-1611532736579-6b16e2b50449?w=400&h=200&fit=crop" alt="Photo editing" class="card-image">
+                        <h3>Editing Photos Free Apps</h3>
+                        <p>Best free photo editing tools to enhance your pictures.</p>
+                    </button>
+                </div>
+                <div class="card">
+                    <button class="card-trigger" onclick="openModal('modal31')">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWBhPTZouo7s5UhUCJG6ppqt9ELdvkASO8ftTrTL8hqUCmQV8tsvAHQvVvJgnY08ToTHM&usqp=CAU" alt="Photography club" class="card-image">
+                        <h3>Photography Clubs Local</h3>
+                        <p>Connect with local photography groups and share your passion.</p>
+                    </button>
+                </div>
+                <div class="card">
+                    <button class="card-trigger" onclick="openModal('modal32')">
+                        <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=400&h=200&fit=crop" alt="Selling photos" class="card-image">
+                        <h3>Selling Photos Online</h3>
+                        <p>Turn your photography hobby into income through online platforms.</p>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Crypto Travel Section -->
+        <section>
+            <h2 class="section-title">✈️ Travel Companies Accepting Crypto</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <button class="card-trigger" onclick="openModal('modal33')">
+                        <img src="https://cdn1.travala.com/wp-content/uploads/2020/09/travala-klever.jpg" alt="Hotel booking" class="card-image">
+                        <h3>Travala.com Bookings</h3>
+                        <p>Book 3M+ hotels and flights worldwide with 100+ cryptocurrencies.</p>
+                    </button>
+                </div>
+                <div class="card">
+                    <button class="card-trigger" onclick="openModal('modal34')">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdlJcKXljdY1GpiFsPlkG4oWLtujSYq2wgYQ&s" alt="Cheap flights" class="card-image">
+                        <h3>CheapAir.com Flights</h3>
+                        <p>Find affordable flights and accept cryptocurrency for payments.</p>
+                    </button>
+                </div>
+                <div class="card">
+                    <button class="card-trigger" onclick="openModal('modal35')">
+                        <img src="https://fintechbaltic.com/wp-content/uploads/2021/04/airBaltic-Worlds-First-Airline-to-Issue-NFTs.jpg" alt="AirBaltic" class="card-image">
+                        <h3>AirBaltic Bitcoin Tickets</h3>
+                        <p>Purchase airline tickets with Bitcoin for European travel.</p>
+                    </button>
+                </div>
+                <div class="card">
+                    <button class="card-trigger" onclick="openModal('modal36')">
+                        <img src="https://www.travelandtourworld.com/wp-content/uploads/2025/07/tech-2.jpg" alt="Alternative airlines" class="card-image">
+                        <h3>Alternative Airlines 100+ Cryptos</h3>
+                        <p>Flight booking platform accepting over 100 different cryptocurrencies.</p>
+                    </button>
+                </div>
+                <div class="card">
+                    <button class="card-trigger" onclick="openModal('modal37')">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIw1hJyBm21EB0icPeXNNZZZD1ACr3qCSt_A&s" alt="Surf Air" class="card-image">
+                        <h3>Surf Air Regional Flights</h3>
+                        <p>Regional charter flights with cryptocurrency payment options.</p>
+                    </button>
+                </div>
+                <div class="card">
+                    <button class="card-trigger" onclick="openModal('modal38')">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxVFPKrGnYxrweO2tLesxAXbvYebJMwqpwxA&s" alt="Luxury travel" class="card-image">
+                        <h3>Berkeley Travel Luxury</h3>
+                        <p>Premium travel booking service accepting various cryptocurrencies.</p>
+                    </button>
+                </div>
+                <div class="card">
+                    <button class="card-trigger" onclick="openModal('modal39')">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhciTTbnNrb24eRHjxDuQLd8MrbH0iveO9Pg&s" alt="Multi-crypto travel" class="card-image">
+                        <h3>XcelTrip Multi-Crypto</h3>
+                        <p>Travel platform supporting multiple cryptocurrencies for bookings.</p>
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modals for Heart Health -->
+    <div id="modal1" class="modal" onclick="if(event.target === this) closeModal('modal1')">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal1')">&times;</button>
+            <h2>Managing Blood Pressure</h2>
+            <h3>Understanding Your Numbers</h3>
+            <p>Blood pressure management is critical for heart health. Regular monitoring helps you track your progress and catch issues early. The target for most seniors is 120/80 mmHg or lower.</p>
+            <p><strong>Key strategies:</strong> Maintain a DASH diet (Dietary Approaches to Stop Hypertension), exercise regularly, reduce sodium intake, manage stress through meditation, and take medications as prescribed.</p>
+            <h3>Monitoring Tips</h3>
+            <p>Check your blood pressure at the same time each day, preferably in the morning before breakfast. Keep a log to share with your doctor at appointments. Many pharmacies offer free blood pressure checks.</p>
+            <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=600&h=300&fit=crop" alt="Blood pressure monitoring" class="modal-image">
+        </div>
+    </div>
+
+    <div id="modal2" class="modal" onclick="if(event.target === this) closeModal('modal2')">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal2')">&times;</button>
+            <h2>Cholesterol Control Diet</h2>
+            <h3>Heart-Healthy Foods</h3>
+            <p>A heart-healthy diet rich in fiber, omega-3 fatty acids, and antioxidants can significantly lower your cholesterol levels naturally. Aim for at least 7-10 servings of fruits and vegetables daily.</p>
+            <p><strong>Best choices:</strong> Oily fish (salmon, mackerel), nuts and seeds, whole grains, olive oil, legumes, and lean proteins. Avoid processed foods, trans fats, and excess saturated fat.</p>
+            <h3>Shopping Smart</h3>
+            <p>Read nutrition labels carefully. Look for products low in saturated fat and high in fiber. Choose whole wheat bread, brown rice, and unsalted nuts. Visit your local farmer's market for fresh, seasonal produce.</p>
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&h=300&fit=crop" alt="Healthy food" class="modal-image">
+        </div>
+    </div>
+
+    <div id="modal3" class="modal" onclick="if(event.target === this) closeModal('modal3')">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal3')">&times;</button>
+            <h2>Heart-Healthy Exercise</h2>
+            <h3>Safe Activity Guidelines</h3>
+            <p>Regular exercise strengthens your heart and improves circulation. Aim for at least 150 minutes of moderate-intensity activity per week, such as brisk walking, swimming, or cycling.</p>
+            <p>Walking 30 minutes daily reduces heart disease risk by 30%. Always warm up for 5-10 minutes and cool down afterward. Listen to your body and stop if you experience chest pain or shortness of breath.</p>
+            <h3>Strength and Flexibility</h3>
+            <p>Include resistance training 2-3 times weekly to maintain muscle mass and bone density. Gentle stretching and yoga improve flexibility and reduce stress, both beneficial for heart health.</p>
+            <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=600&h=300&fit=crop" alt="Senior walking" class="modal-image">
+        </div>
+    </div>
+
+    <div id="modal4" class="modal" onclick="if(event.target === this) closeModal('modal4')">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal4')">&times;</button>
+            <h2>Stress Reduction Techniques</h2>
+            <h3>Mindfulness Practices</h3>
+            <p>Chronic stress increases heart disease risk. Meditation, even for 10-15 minutes daily, can significantly lower blood pressure and stress hormones. Try guided meditation apps or local classes.</p>
+            <p><strong>Simple techniques:</strong> Deep breathing exercises, progressive muscle relaxation, and mindfulness meditation. Practice these regularly for best results.</p>
+            <h3>Lifestyle Changes</h3>
+            <p>Ensure adequate sleep (7-9 hours nightly), maintain social connections, enjoy hobbies, and spend time in nature. These activities reduce stress naturally and improve overall well-being.</p>
+            <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=600&h=300&fit=crop" alt="Meditation" class="modal-image">
+        </div>
+    </div>
+
+    <div id="modal5" class="modal" onclick="if(event.target === this) closeModal('modal5')">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal5')">&times;</button>
+            <h2>Warning Signs Checklist</h2>
+            <h3>Symptoms to Watch For</h3>
+            <p>Know the warning signs of a heart attack: chest pain or pressure, shortness of breath, lightheadedness, nausea, and discomfort in arms or jaw. Women may experience different symptoms like fatigue or indigestion.</p>
+            <p><strong>Call 911 immediately if:</strong> You experience sudden chest pain, severe shortness of breath, fainting, or symptoms lasting more than a few minutes.</p>
+            <h3>Other Warning Signs</h3>
+            <p>Persistent heart palpitations, swollen ankles or feet, unexplained fatigue, or difficulty exercising as usual may indicate heart problems. Don't ignore these symptoms—consult your doctor promptly.</p>
+            <img src="https://static.vecteezy.com/system/resources/previews/027/668/923/non_2x/check-alert-and-uncheck-exclamation-point-caution-alarm-danger-sign-vector.jpg" alt="Heart checkup" class="modal-image">
+        </div>
+    </div>
+
+    <div id="modal6" class="modal" onclick="if(event.target === this) closeModal('modal6')">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal6')">&times;</button>
+            <h2>Medication Adherence</h2>
+            <h3>Taking Your Heart Medications</h3>
+            <p>Heart medications are essential for managing conditions and preventing complications. Always take them exactly as prescribed, even if you feel fine. Never skip doses or alter amounts without consulting your doctor.</p>
+            <p><strong>Common heart medications:</strong> ACE inhibitors, beta-blockers, statins, aspirin, and diuretics. Each serves a specific purpose in managing heart health.</p>
+            <h3>Memory Aids</h3>
+            <p>Use a pill organizer or set phone reminders. Keep a medication list with you at all times. Discuss any side effects with your doctor—there are usually alternatives available. Store medications in a cool, dry place away from direct sunlight.</p>
+            <img src="https://mobisoftinfotech.com/resources/wp-content/uploads/2018/09/Understanding-How-Pharmacist-Interventions-Improve-Medication-Adherence-Banner.png" alt="Medication" class="modal-image">
+        </div>
+    </div>
+
+    <div id="modal7" class="modal" onclick="if(event.target === this) closeModal('modal7')">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal7')">&times;</button>
+            <h2>Annual Checkup Guide</h2>
+            <h3>What to Expect</h3>
+            <p>Annual heart checkups typically include blood pressure measurement, cholesterol screening, EKG if needed, and discussion of risk factors. These appointments help catch problems early and adjust treatment plans.</p>
+            <p><strong>Preparation:</strong> Wear comfortable clothing, bring your medication list, and prepare questions for your doctor. Fasting may be required for cholesterol tests—your doctor will inform you.</p>
+            <h3>Important Tests</h3>
+            <p>Blood work checks for cholesterol and blood sugar levels. An EKG measures electrical activity of your heart. Depending on symptoms, stress tests or imaging may be recommended. Don't hesitate to ask your doctor about any findings.</p>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTD5HBIQf8x0WRc_l_Gx7wfNZx6WkT1k0Oxnw&s" alt="Doctor checkup" class="modal-image">
+        </div>
+    </div>
+
+    <!-- Modals for Tax Breaks -->
+    <div id="modal8" class="modal" onclick="if(event.target === this) closeModal('modal8')">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal8')">&times;</button>
+            <h2>Standard Deduction 2025</h2>
+            <h3>2025 Tax Year Deductions</h3>
+            <p>The standard deduction for 2025 is $15,700 for single filers and $31,400 for married filing jointly. If you're 65 or older, you get an additional $2,050 (single) or $1,650 per spouse if married.</p>
+            <p>This means seniors can earn significantly more before owing federal income tax. Taking the standard deduction is often simpler than itemizing, especially for retirees with straightforward finances.</p>
+            <h3>Maximizing Benefits</h3>
+            <p>If you have significant medical expenses or property taxes, itemizing might be better. Consult with a tax professional to determine which option saves you the most money. Keep receipts for any deductible expenses.</p>
+            <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4BqZtjbkEpZH99SL97XThf7s02risJlrBGNWXpEvLRrvWaHsShfNsXZXTrZ2t87zxKbPiA55foX5mNBlq5YEvdLqpkPs8pO6KwZVE94uljo6NJqQqlmEZ4EdCHzXeKSC8LDPKzl5uSRyRecbHv-LirptQ55ihk-q0-nQ7HinpcT0_GRGwAaWVUBf3E9-L/w1200-h700-rw/Standard%20Deduction%20for%20AY%202025-26.webp" alt="Tax forms" class="modal-image">
+        </div>
+    </div>
+
+    <div id="modal9" class="modal" onclick="if(event.target === this) closeModal('modal9')">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal9')">&times;</button>
+            <h2>Social Security Taxation</h2>
+            <h3>How Benefits Are Taxed</h3>
+            <p>Up to 85% of your Social Security benefits may be taxable depending on your combined income. However, many retirees pay no tax on benefits. For single filers, if your combined income is $25,000 or less, your benefits are tax-free.</p>
+            <p>For married couples filing jointly, the threshold is $32,000. Combined income includes adjusted gross income, nontaxable interest, and half of Social Security benefits.</p>
+            <h3>Planning Strategy</h3>
+            <p>Work with a tax advisor to strategically manage withdrawals from different income sources. Delaying Social Security may result in higher benefits with lower tax impact. Request a Social Security Statement to verify your earning record.</p>
+            <img src="https://www.mahaswayam.in/wp-content/uploads/2025/01/Say-Goodbye-to-Taxes-on-Social-Security-Benefits-in-2025-Know-Which-States-Are-Free-from-Taxation.jpg" alt="Social security" class="modal-image">
+        </div>
+    </div>
+
+    <div id="modal10" class="modal" onclick="if(event.target === this) closeModal('modal10')">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal10')">&times;</button>
+            <h2>Roth IRA Conversions</h2>
+            <h3>Converting to Tax-Free Growth</h3>
+            <p>A Roth IRA conversion involves moving money from a traditional IRA to a Roth IRA. You'll pay taxes on the amount converted now, but the money grows tax-free forever and can be withdrawn tax-free in retirement.</p>
+            <p>Timing is crucial. Converting in low-income years can minimize the tax impact. Many retirees benefit from converting in early retirement years when income is lower.</p>
+            <h3>Strategic Considerations</h3>
+            <p>Evaluate your tax bracket, expected future tax rates, and retirement timeline. A Roth conversion can be beneficial before required minimum distributions begin at age 73. Consult a tax professional to model different scenarios.</p>
+            <img src="https://eu-images.contentstack.com/v3/assets/bltabaa95ef14172c61/blte64a81a0f86563a7/68af2558f1198d667043c19d/roth-ira-conversion.jpg" alt="Investment planning" class="modal-image">
+        </div>
+    </div>
+
+    <div id="modal11" class="modal" onclick="if(event.target === this) closeModal('modal11')">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal11')">&times;</button>
+            <h2>Property Tax Relief</h2>
+            <h3>Senior Tax Relief Programs</h3>
+            <p>Many states offer property tax relief programs for seniors aged 65 and older. These programs can reduce your property tax burden through homestead exemptions, circuit breakers, or direct credits.</p>
+            <p>Eligibility requirements and benefits vary by state and local jurisdiction. Some programs are automatic, while others require application. Check your state's tax assessor website for specific programs available in your area.</p>
+            <h3>How to Apply</h3>
+            <p>Contact your local assessor's office or county tax collector. You'll need proof of age and ownership. Application deadlines vary—typically before your property tax bill. Apply early to avoid missing deadlines and secure all available benefits.</p>
+            <img src="https://assets-news.housing.com/news/wp-content/uploads/2022/01/12153526/Property-Tax-shutterstock_1060261916-1200x700-compressed.jpg" alt="House" class="modal-image">
+        </div>
+    </div>
+
+    <div id="modal12" class="modal" onclick="if(event.target === this) closeModal('modal12')">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal12')">&times;</button>
+            <h2>Medical Expense Deductions</h2>
+            <h3>Deducting Healthcare Costs</h3>
+            <p>You can deduct qualified medical expenses exceeding 7.5% of your adjusted gross income. This includes insurance premiums, copays, prescriptions, dental work, glasses, hearing aids, and long-term care insurance.</p>
+            <p>Keep detailed receipts and documentation for all medical expenses. Some retirees use Health Savings Accounts (HSAs) for tax-advantaged medical saving, though eligibility has specific requirements.</p>
+            <h3>Frequently Overlooked Deductions</h3>
+            <p>Transportation to medical appointments, home modifications for disabilities, and certain medical equipment qualify. Medical travel expenses for necessary treatment at a distant facility are deductible. Maintain a mileage log for deduction accuracy.</p>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPtfxjgMFCyEg9cyaXo31EPYaV9mdLuD-nKQ&s" alt="Medical bills" class="modal-image">
+        </div>
+    </div>
+
+    <div id="modal13" class="modal" onclick="if(event.target === this) closeModal('modal13')">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal13')">&times;</button>
+            <h2>Senior Credit Benefits</h2>
+            <h3>Available Tax Credits</h3>
+            <p>The Retirement Savings Contributions Credit (Saver's Credit) helps low-income retirees who contribute to retirement accounts. The Child and Dependent Care Credit helps if you pay for care of dependents or disabled adults.</p>
+            <p>The Earned Income Tax Credit (EITC) may be available to some seniors with limited income. The Credit for the Elderly provides up to $1,125 for eligible retirees aged 65+ with modest incomes.</p>
+            <h3>Maximizing Your Benefits</h3>
+            <p>Credits are better than deductions because they directly reduce your tax. Review all available credits to see which apply to your situation. Use tax software or consult a tax professional to ensure you claim all eligible credits.</p>
+            <img src="https://i2-prod.dailyrecord.co.uk/article35885056.ece/ALTERNATES/s1200/27_Happy-mature-couple-using-laptop.jpg" alt="Benefits" class="modal-image">
+        </div>
+    </div>
+
+    <!-- Modals for RV Travel -->
+    <div id="modal14" class="modal" onclick="if(event.target === this) closeModal('modal14')">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal14')">&times;</button>
+            <h2>Best RV Routes USA</h2>
+            <h3>Classic American Road Trips</h3>
+            <p>Route 66 remains the iconic American road trip, spanning 2,448 miles from Chicago to Los Angeles through 8 states. The Pacific Coast Highway offers stunning oceanside views along California's legendary route.</p>
+            <p>Other favorites include the Blue Ridge Parkway through the Appalachians, the Great River Road along the Mississippi, and the Trans-Canada Highway for international adventurers. Each offers unique scenery, culture, and attractions.</p>
+            <h3>Planning Your Route</h3>
+            <p>Plan your route during favorable weather seasons. Spring and fall offer comfortable temperatures. Download offline maps, research campgrounds along your route, and make reservations in advance during peak season. Consider your RV size when selecting roads.</p>
+            <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=600&h=300&fit=crop" alt="Road trip" class="modal-image">
+        </div>
+    </div>
+
+    <div id="modal15" class="modal" onclick="if(event.target === this) closeModal('modal15')">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal15')">&times;</button>
+            <h2>RV Rental vs Buying</h2>
+            <h3>Comparing Your Options</h3>
+            <p><strong>Renting:</strong> Best for testing RV life, one-time trips, or no maintenance commitment. Typical costs are $150-300/day. No repair costs, storage fees, or long-term commitment. Perfect for short-term exploration.</p>
+            <p><strong>Buying:</strong> Better for frequent travelers planning extended trips. Initial investment is $30,000-150,000+ depending on type. Ongoing costs include insurance, registration, maintenance, and storage—averaging $5,000-10,000 yearly.</p>
+            <h3>Break-Even Analysis</h3>
+            <p>Calculate your travel plans: if renting $250/day for 30 days costs $7,500 annually, a used RV might break even within 2-3 years of similar travel. Consider your commitment level, frequency of use, and preferred amenities when deciding.</p>
+            <img src="https://www.bankrate.com/2022/07/19185115/Should-you-buy-or-rent-an-RV.jpg" alt="RV comparison" class="modal-image">
+        </div>
+    </div>
+
+    <div id="modal16" class="modal" onclick="if(event.target === this) closeModal('modal16')">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal16')">&times;</button>
+            <h2>National Park Camping</h2>
+            <h3>RV Camping in America's Parks</h3>
+            <p>The National Park System offers incredible RV camping opportunities. Yellowstone, Grand Canyon, Yosemite, and Zion all provide RV-friendly campgrounds. Reservations book quickly during summer—plan 4-6 months ahead.</p>
+            <p>Many parks limit RV size. Class B and C motorhomes work best. Camping costs range $25-40/night. Some parks are better for RV travel than others; research hook-up availability and road conditions before booking.</p>
+            <h3>Permits and Fees</h3>
+            <p>Purchase America the Beautiful Pass ($80/year) for unlimited national park entry. Each campground charges a separate fee. Some parks offer discounts for seniors. Download offline maps and guides before arriving in areas with limited cell service.</p>
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&h=300&fit=crop" alt="National parks" class="modal-image">
+        </div>
+    </div>
+
+    <div id="modal17" class="modal" onclick="if(event.target === this) closeModal('modal17')">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal17')">&times;</button>
+            <h2>RV Maintenance Tips</h2>
+            <h3>Essential Maintenance Schedule</h3>
+            <p>Check fluid levels weekly (engine oil, coolant, transmission fluid). Inspect tire pressure and condition before each trip. Change engine oil every 10,000 miles. Service air and water filters annually or as needed.</p>
+            <p>Test all systems seasonally: heating, air conditioning, water systems, and appliances. Seal any roof leaks immediately to prevent water damage. Winterize before cold seasons and de-winterize before warm seasons.</p>
+            <h3>Professional Services</h3>
+            <p>Have brakes serviced annually. Check roof seams and caulking annually. Service septic and grey water tanks as needed. Keep maintenance records for resale value. Join roadside assistance programs for emergencies on the road.</p>
+            <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=600&h=300&fit=crop" alt="RV maintenance" class="modal-image">
+        </div>
+    </div>
+
+    <div id="modal18" class="modal" onclick="if(event.target === this) closeModal('modal18')">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal18')">&times;</button>
+            <h2>Road Trip Budgeting</h2>
+            <h3>Planning Your Expenses</h3>
+            <p>Budget $0.06-0.10 per mile for fuel (varies by RV size and fuel prices). Campgrounds average $25-40/night. Food costs less when cooking in your RV—approximately $50-100 daily for two people versus $150+ eating out.</p>
+            <p>Plan activities in advance. Many attractions charge fees ($10-25 per person). National parks and America the Beautiful Pass ($80/year) offer excellent value for park entry.</p>
+            <h3>Money-Saving Strategies</h3>
+            <p>Travel during shoulder seasons for lower prices. Camp in national forests and BLM lands (often free or $10-15/night). Use campground discount memberships (Good Sam Club, Passport America). Track expenses to stay on budget and adjust spending as needed.</p>
+            <img src="https://images.unsplash.com/photo-1521295121783-8a321d551ad2?w=600&h=300&fit=crop" alt="Budget planning" class="modal-image">
+        </div>
+    </div>
+
+    <div id="modal19" class="modal" onclick="if(event.target === this) closeModal('modal19')">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal19')">&times;</button>
+            <h2>Winter RV Living</h2>
+            <h3>Cold Weather Preparation</h3>
+            <p>Insulate water pipes and tank with foam covers. Drain fresh water tanks before freezing. Use RV antifreeze in grey and black water tanks. Install heated hose covers for water connections. Keep vents clear of snow.</p>
+            <p>Upgrade to block heaters if traveling to extreme cold. Ensure propane heater is in good condition. Stock extra propane bottles. Keep generators, water pumps, and batteries protected from freeze damage.</p>
+            <h3>Comfortable Winter Living</h3>
+            <p>Use thermal curtains and window coverings to retain heat. Install weather stripping around doors and windows. Keep indoor humidity adequate to prevent condensation. Stay active and spend time in heated public spaces during extreme cold. Join winter RV communities in warm climates like Arizona, Florida, or Mexico.</p>
+            <img src="https://montemlife.com/cdn/shop/articles/Winter_Bambi.jpg?v=1698276813" alt="Winter RV" class="modal-image">
+        </div>
+    </div>
+
+    <div id="modal20" class="modal" onclick="if(event.target === this) closeModal('modal20')">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal20')">&times;</button>
+            <h2>Group RV Caravans</h2>
+            <h3>Organized Travel Experiences</h3>
+            <p>RV caravan groups offer organized trips with planned routes, campgrounds, and activities. Groups typically include 10-100+ RVs traveling together. Benefits include making friends, shared activities, group discounts, and travel security.</p>
+            <p>Popular organizations include FMCA (Family Motor Coach Association), Good Sam Club, and Escapees. Many offer local chapters and nationwide rallies with thousands of RVers gathering for weeks-long adventures.</p>
+            <h3>Finding Your Group</h3>
+            <p>Research groups focusing on your interests: international travel, national parks, or destination-specific caravans. Many groups are themed (snowbirds, pet-friendly, photography). Join clubs' online forums to ask questions and meet group members before booking.</p>
+            <img src="https://topolo-rv.com/wp-content/uploads/2023/02/Caravans-trailer-rv.jpg" alt="Group caravans" class="modal-image">
+        </div>
+    </div>
+
+    <!-- Modals for Walking -->
+    <div id="modal21" class="modal" onclick="if(event.target === this) closeModal('modal21')">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal21')">&times;</button>
+            <h2>Daily Step Goals 50+</h2>
+            <h3>Recommended Activity Levels</h3>
+            <p>Health experts recommend at least 10,000 steps daily for optimal health. However, research shows that even 7,000 steps daily significantly improves health outcomes. For less active individuals starting a fitness journey, 3,000-5,000 steps is a good starting point.</p>
+            <p>A 10,000-step daily routine can result in approximately 5 pounds of fat loss over a year and dramatically reduces heart disease risk. Walking just 30 minutes daily provides substantial health benefits.</p>
+            <h3>Progress Gradually</h3>
+            <p>Increase your daily steps by 500-1,000 weekly. Use a fitness tracker or pedometer to monitor progress. Set realistic goals based on your current fitness level. Celebrate milestones and adjust goals as your fitness improves.</p>
+            <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=600&h=300&fit=crop" alt="Steps goal" class="modal-image">
+        </div>
+    </div>
+
+    <div id="modal22" class="modal" onclick="if(event.target === this) closeModal('modal22')">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal22')">&times;</button>
+            <h2>Walking vs Running Benefits</h2>
+            <h3>Why Walking Wins for Seniors</h3>
+            <p>Walking is a low-impact exercise that's easier on joints than running. Regular walking strengthens bones, improves cardiovascular health, maintains healthy weight, and enhances mental well-being. It's accessible to all fitness levels.</p>
+            <p>Running carries higher injury risk for seniors, particularly affecting knees, ankles, and hips. Walking provides similar cardiovascular benefits with less stress on joints. Both activities are excellent; choose what's sustainable for you.</p>
+            <h3>Maximizing Walking Benefits</h3>
+            <p>Walk at a brisk pace (3-4 mph) for optimal cardiovascular benefit. Vary terrain and intensity with hills or interval training. Walk with friends for social engagement. Walking outdoors in nature provides additional mental health benefits.</p>
+            <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=600&h=300&fit=crop" alt="Walking vs running" class="modal-image">
+        </div>
+    </div>
+
+    <div id="modal23" class="modal" onclick="if(event.target === this) closeModal('modal23')">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal23')">&times;</button>
+            <h2>Proper Walking Shoes</h2>
+            <h3>Choosing the Right Footwear</h3>
+            <p>Properly fitting walking shoes prevent blisters, pain, and injury. Choose shoes with good arch support, cushioning, and breathable material. Visit specialty running stores where professionals analyze your gait to recommend appropriate shoes for your foot type.</p>
+            <p>Look for shoes with wide toe boxes for comfort. Ensure a finger-width space between your longest toe and shoe end. Shoes should feel comfortable immediately—there's no "break-in" period needed for modern athletic shoes.</p>
+            <h3>Maintenance and Replacement</h3>
+            <p>Replace walking shoes every 300-500 miles (approximately every 4-6 months with regular walking). Inspect shoes weekly for wear patterns and damage. Keep multiple pairs to rotate, extending shoe life. Consider orthotic inserts for additional support if needed.</p>
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&h=300&fit=crop" alt="Walking shoes" class="modal-image">
+        </div>
+    </div>
+
+    <div id="modal24" class="modal" onclick="if(event.target === this) closeModal('modal24')">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal24')">&times;</button>
+            <h2>Interval Walking Training</h2>
+            <h3>Boosting Walking Intensity</h3>
+            <p>Interval training alternates between moderate and high-intensity walking. Warm up 5 minutes at normal pace. Then alternate 2 minutes brisk walking with 1 minute easy pace recovery. Repeat 5-6 times for a 30-minute workout.</p>
+            <p>This training method increases cardiovascular fitness faster than steady-pace walking while remaining safe for seniors. It improves metabolism, strengthens muscles, and burns more calories in less time.</p>
+            <h3>Progressive Training</h3>
+            <p>Start with less frequent intervals (2-3 times weekly) and gradually increase. Listen to your body and rest between sessions. Include strength training 2-3 times weekly for comprehensive fitness. Consult your doctor before beginning any new exercise program.</p>
+            <img src="https://static.toiimg.com/thumb/msid-125536566,width-1280,height-720,resizemode-4/125536566.jpg" alt="Interval training" class="modal-image">
+        </div>
+    </div>
+
+    <div id="modal25" class="modal" onclick="if(event.target === this) closeModal('modal25')">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal25')">&times;</button>
+            <h2>Walking Groups Community</h2>
+            <h3>Finding Your Group</h3>
+            <p>Local walking groups provide motivation, friendship, and accountability. Search meetup.com for senior walking groups in your area. Many communities organize free or low-cost walking clubs meeting several times weekly. Parks departments often sponsor group walks.</p>
+            <p>Churches, libraries, and senior centers frequently organize walking groups. Mall walking programs provide climate-controlled indoor walking with socializing. Online communities connect virtual walking enthusiasts for tracking progress together.</p>
+            <h3>Benefits of Group Walking</h3>
+            <p>Walking groups increase adherence to fitness goals. Social connection combats loneliness and depression common in seniors. Shared experiences create lasting friendships. Group accountability motivates consistent participation. Various groups offer different paces and distances.</p>
+            <img src="https://media.cnn.com/api/v1/images/stellar/prod/220530142547-seniors-walking-stock.jpg?c=original" alt="Walking group" class="modal-image">
+        </div>
+    </div>
+
+    <div id="modal26" class="modal" onclick="if(event.target === this) closeModal('modal26')">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal26')">&times;</button>
+            <h2>Tracking Fitness Progress</h2>
+            <h3>Monitoring Your Activity</h3>
+            <p>Fitness trackers (Fitbit, Apple Watch, Garmin) monitor steps, distance, calories burned, and heart rate. Smartphone apps (Google Fit, Apple Health) provide free tracking. Simply counting daily steps on a basic pedometer works perfectly well.</p>
+            <p>Track weight weekly (not daily), blood pressure regularly, and fitness metrics monthly. Keep a walking journal noting date, distance, time, how you felt, and any issues encountered. Review progress monthly to adjust goals and stay motivated.</p>
+            <h3>Setting Achievable Goals</h3>
+            <p>Use SMART goals: Specific (10,000 steps), Measurable (tracked daily), Achievable (realistic for your fitness level), Relevant (aligns with health objectives), Time-bound (by date). Celebrate milestones and progress, not just final goals. Share achievements with friends for encouragement.</p>
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/021/296/399/small/collection-of-home-gym-workout-during-the-covid-lockdown-flat-style-illustration-of-diverse-people-doing-exercise-indoors-with-dumbbells-weights-vector.jpg" alt="Fitness tracker" class="modal-image">
+        </div>
+    </div>
+
+    <!-- Modals for Photography -->
+    <div id="modal27" class="modal" onclick="if(event.target === this) closeModal('modal27')">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal27')">&times;</button>
+            <h2>Best Cameras Under $500</h2>
+            <h3>Affordable Camera Options</h3>
+            <p><strong>Canon PowerShot G7X Mark III:</strong> $550 (sometimes on sale under $500). Compact, high-quality zoom, excellent for travel and everyday photography. Popular with photography enthusiasts globally.</p>
+            <p><strong>Nikon Coolpix A900:</strong> Around $500. Great zoom range, user-friendly, excellent value. <strong>Sony ZV-E1:</strong> Mirrorless option around $550 (refurbished under $500). Professional-quality images with newer technology.</p>
+            <h3>Budget Considerations</h3>
+            <p>Used cameras offer better value for beginners. Consider lens quality alongside body price. Tripods, memory cards, and camera bags add to total cost. Rent before buying to test cameras. Many models offer similar quality at different price points—prioritize what matters to you.</p>
+            <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=600&h=300&fit=crop" alt="Camera" class="modal-image">
+        </div>
+    </div>
+
+    <div id="modal28" class="modal" onclick="if(event.target === this) closeModal('modal28')">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal28')">&times;</button>
+            <h2>Smartphone Photography Tips</h2>
+            <h3>Mastering Mobile Photos</h3>
+            <p><strong>Composition:</strong> Use the rule of thirds—imagine a 3x3 grid and place subjects on intersection lines. Keep horizons level. Leave negative space. Avoid centering every subject.</p>
+            <p><strong>Lighting:</strong> Golden hour (sunrise/sunset) provides flattering, soft light. Avoid harsh midday sun. Use available shadows for depth and drama. Backlit photos create interesting silhouettes.</p>
+            <h3>Camera Settings</h3>
+            <p>Clean your lens frequently. Use gridlines to compose better. Adjust exposure by tapping the subject. Lock focus by holding your finger on the screen. Use HDR mode for scenes with extreme brightness differences. Portrait mode blurs backgrounds beautifully.</p>
+            <img src="https://i.ytimg.com/vi/_ZYGsx1i5L8/maxresdefault.jpg" alt="Smartphone photography" class="modal-image">
+        </div>
+    </div>
+
+    <div id="modal29" class="modal" onclick="if(event.target === this) closeModal('modal29')">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal29')">&times;</button>
+            <h2>Nature Photography Spots</h2>
+            <h3>Scenic Locations for Photography</h3>
+            <p><strong>Mountain Destinations:</strong> Banff and Lake Louise (Canada), Tetons (Wyoming), Swiss Alps. Famous for stunning sunrise/sunset photography, dramatic landscapes, and wildlife.</p>
+            <p><strong>Coastal Areas:</strong> Big Sur (California), Antelope Canyon (Arizona), Cliffs of Moher (Ireland). Offer colorful skies, unique geological formations, and ocean photography opportunities.</p>
+            <h3>Planning Photo Trips</h3>
+            <p>Visit popular spots during off-peak seasons for fewer crowds. Research sunrise/sunset times to arrive early. Bring a tripod for sharp images. Scout locations before optimal light. Check weather forecasts and road conditions. Respect private property and park regulations.</p>
+            <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&h=300&fit=crop" alt="Nature photography" class="modal-image">
+        </div>
+    </div>
+
+    <div id="modal30" class="modal" onclick="if(event.target === this) closeModal('modal30')">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal30')">&times;</button>
+            <h2>Editing Photos Free Apps</h2>
+            <h3>Essential Editing Tools</h3>
+            <p><strong>Snapseed:</strong> Professional-grade editing with intuitive controls. Adjust exposure, contrast, saturation, and more. Free on iPhone and Android.</p>
+            <p><strong>Adobe Lightroom Mobile:</strong> Industry-standard editing software with free version. Advanced controls with easy learning curve. <strong>Pixlr:</strong> Layer editing, filters, and effects. Similar capabilities to Photoshop at no cost.</p>
+            <h3>Editing Basics</h3>
+            <p>Start with exposure and contrast adjustments. Increase vibrance and saturation subtly for natural-looking colors. Strengthen shadows and highlights for depth. Adjust whites and blacks for crisp images. Apply filters sparingly. Enhance sharpness slightly for clarity.</p>
+            <img src="https://images.unsplash.com/photo-1611532736579-6b16e2b50449?w=600&h=300&fit=crop" alt="Photo editing" class="modal-image">
+        </div>
+    </div>
+
+    <div id="modal31" class="modal" onclick="if(event.target === this) closeModal('modal31')">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal31')">&times;</button>
+            <h2>Photography Clubs Local</h2>
+            <h3>Connecting with Photographers</h3>
+            <p>Local camera clubs meet monthly for photo sharing, critiques, and group outings. Search meetup.com or contact local libraries and community centers for club information. Many clubs welcome beginners and experienced photographers equally.</p>
+            <p>Online communities like Reddit's r/photography and Fred Miranda forums connect photographers worldwide. Facebook groups offer gear recommendations and photo feedback. Photography schools offer classes from beginner to advanced levels.</p>
+            <h3>Benefits of Membership</h3>
+            <p>Learn from experienced photographers through critiques and workshops. Discover new shooting locations through group photo walks. Access discounts on camera gear and classes. Form lasting friendships with fellow photography enthusiasts. Share your passion and get inspired by others' work.</p>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWBhPTZouo7s5UhUCJG6ppqt9ELdvkASO8ftTrTL8hqUCmQV8tsvAHQvVvJgnY08ToTHM&usqp=CAU" alt="Photography club" class="modal-image">
+        </div>
+    </div>
+
+    <div id="modal32" class="modal" onclick="if(event.target === this) closeModal('modal32')">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal32')">&times;</button>
+            <h2>Selling Photos Online</h2>
+            <h3>Photography Monetization Platforms</h3>
+            <p><strong>Stock Photo Sites:</strong> Shutterstock, Getty Images, Adobe Stock, Alamy. Upload photos once, earn passive income from licenses. Higher barriers to entry with stricter quality requirements but better payouts.</p>
+            <p><strong>Beginner Platforms:</strong> Etsy, Redbubble, Printful. Sell prints, merchandise, and digital downloads. Lower technical requirements. Keep higher percentages but typically lower sales volume.</p>
+            <h3>Getting Started</h3>
+            <p>Build a portfolio of 20-50 high-quality images before uploading. Ensure proper licensing for locations in photos. Price competitively while valuing your work. Use keywords and descriptions to improve discoverability. Expect slow initial sales; build consistently over time. Market your work on social media to drive traffic.</p>
+            <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=600&h=300&fit=crop" alt="Selling photos" class="modal-image">
+        </div>
+    </div>
+
+    <!-- Modals for Crypto Travel -->
+    <div id="modal33" class="modal" onclick="if(event.target === this) closeModal('modal33')">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal33')">&times;</button>
+            <h2>Travala.com Bookings</h2>
+            <h3>Crypto-Powered Travel Booking</h3>
+            <p>Travala.com is a leading platform for booking accommodations and flights worldwide with over 100 different cryptocurrencies. Access millions of hotels, apartments, and flights. Save 10-30% compared to traditional booking sites through special crypto discounts.</p>
+            <p>The platform accepts Bitcoin, Ethereum, Litecoin, Ripple, and many altcoins. Complete booking takes minutes. Instant confirmation without currency conversion delays typical with fiat transactions. Perfect for crypto-savvy travelers wanting to use digital assets.</p>
+            <h3>Getting Started</h3>
+            <p>Create a free Travala account. Search destinations and dates like traditional booking sites. Select your property or flight. Choose cryptocurrency payment option. Transfer crypto from your wallet. Receive instant confirmation and booking details. The platform handles all currency conversion and payment processing.</p>
+            <img src="https://cdn1.travala.com/wp-content/uploads/2020/09/travala-klever.jpg" alt="Hotel booking" class="modal-image">
+        </div>
+    </div>
+
+    <div id="modal34" class="modal" onclick="if(event.target === this) closeModal('modal34')">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal34')">&times;</button>
+            <h2>CheapAir.com Flights</h2>
+            <h3>Affordable Cryptocurrency Flight Bookings</h3>
+            <p>CheapAir.com has accepted Bitcoin since 2013 and continues accepting multiple cryptocurrencies for flight bookings. Find competitive flight prices with the convenience of crypto payment. Book hotels and car rentals on the same platform.</p>
+            <p>The platform offers price guarantees—if you find a lower price, CheapAir matches it. No hidden fees. Customer service available 24/7 for bookings and flight changes. Flexible cancellation policies on most flights.</p>
+            <h3>Booking Process</h3>
+            <p>Search flights like any travel site. Compare multiple airline options and prices. Select your preferred flights and seats. Choose cryptocurrency payment at checkout. Transfer Bitcoin or other supported crypto. Receive confirmation instantly. Use your crypto to travel affordably worldwide.</p>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdlJcKXljdY1GpiFsPlkG4oWLtujSYq2wgYQ&s" alt="Cheap flights" class="modal-image">
+        </div>
+    </div>
+
+    <div id="modal35" class="modal" onclick="if(event.target === this) closeModal('modal35')">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal35')">&times;</button>
+            <h2>AirBaltic Bitcoin Tickets</h2>
+            <h3>European Aviation Goes Crypto</h3>
+            <p>AirBaltic became one of the first major airlines accepting Bitcoin for ticket purchases. Fly across Europe with cryptocurrency payment. Offers competitive fares from Latvia to major European cities and beyond.</p>
+            <p>The airline provides standard amenities including checked baggage on most fares. Frequent flyer program rewards offer additional value. Bitcoin payments are processed instantly without traditional payment processor delays.</p>
+            <h3>Booking Your Flight</h3>
+            <p>Visit airbaltic.com and search your desired route. Select flights and date. Choose Bitcoin payment option at checkout. Scan QR code or copy address to send payment from your wallet. Ticket confirmation arrives immediately via email. Prepare for departure with your bitcoin-purchased ticket!</p>
+            <img src="https://fintechbaltic.com/wp-content/uploads/2021/04/airBaltic-Worlds-First-Airline-to-Issue-NFTs.jpg" alt="AirBaltic" class="modal-image">
+        </div>
+    </div>
+
+    <div id="modal36" class="modal" onclick="if(event.target === this) closeModal('modal36')">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal36')">&times;</button>
+            <h2>Alternative Airlines 100+ Cryptos</h2>
+            <h3>Most Crypto-Friendly Flight Platform</h3>
+            <p>Alternative Airlines accepts over 100 different cryptocurrencies—more than any other booking platform. Bitcoin, Ethereum, Litecoin, Ripple, Stellar, and countless altcoins are all accepted. Access thousands of flights globally on all major airlines.</p>
+            <p>The platform provides comparison shopping across airlines and price sources. Flexible booking options with refundable tickets available. No hidden fees or surprise charges. Cryptocurrency transactions settle instantly.</p>
+            <h3>Why Choose Alternative Airlines</h3>
+            <p>Accepts the broadest range of cryptocurrencies, perfect if you hold lesser-known digital assets. User-friendly interface similar to traditional travel sites. Excellent customer support. Multiple payment plans available. Best option for maximizing your crypto diversity while booking flights.</p>
+            <img src="https://www.travelandtourworld.com/wp-content/uploads/2025/07/tech-2.jpg" alt="Alternative airlines" class="modal-image">
+        </div>
+    </div>
+
+    <div id="modal37" class="modal" onclick="if(event.target === this) closeModal('modal37')">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal37')">&times;</button>
+            <h2>Surf Air Regional Flights</h2>
+            <h3>Luxury Crypto-Accepted Regional Travel</h3>
+            <p>Surf Air offers regional charter flights accepting cryptocurrency for premium travel experiences. Fly between major cities with private jet-like comfort and convenience. Membership provides unlimited flight access.</p>
+            <p>Skip commercial airport hassles—arrive 15 minutes before departure. Comfortable seating, no security lines, flexible scheduling. Perfect for business travel or special getaways. Cryptocurrency payment option provides ultimate payment flexibility.</p>
+            <h3>Membership and Booking</h3>
+            <p>Join Surf Air membership for unlimited regional flights. Book flights online or via app. Prices vary by route and membership tier. Cryptocurrency discounts often available for direct crypto payments. Experience premium travel with the convenience of digital currency payment.</p>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIw1hJyBm21EB0icPeXNNZZZD1ACr3qCSt_A&s" alt="Surf Air" class="modal-image">
+        </div>
+    </div>
+
+    <div id="modal38" class="modal" onclick="if(event.target === this) closeModal('modal38')">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal38')">&times;</button>
+            <h2>Berkeley Travel Luxury</h2>
+            <h3>Premium Travel with Cryptocurrency</h3>
+            <p>Berkeley Travel specializes in luxury travel experiences accepting various cryptocurrencies. Access exclusive accommodations, private tours, yacht charters, and bespoke travel experiences unavailable through typical booking sites.</p>
+            <p>Expert travel consultants curate personalized itineraries based on your preferences. VIP treatment at partner hotels and restaurants. Flexible booking with dedicated support. Cryptocurrency payment for premium travel without traditional payment processing.</p>
+            <h3>Luxury Travel Services</h3>
+            <p>Book private villas, luxury hotels, and boutique resorts. Arrange private jet charters and yacht rentals. Organize exclusive guided tours and experiences. Plan destination weddings and special events. Contact Berkeley Travel's luxury specialists to book your dream cryptocurrency-funded getaway.</p>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxVFPKrGnYxrweO2tLesxAXbvYebJMwqpwxA&s" alt="Luxury travel" class="modal-image">
+        </div>
+    </div>
+
+    <div id="modal39" class="modal" onclick="if(event.target === this) closeModal('modal39')">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('modal39')">&times;</button>
+            <h2>XcelTrip Multi-Crypto</h2>
+            <h3>Diverse Cryptocurrency Travel Booking</h3>
+            <p>XcelTrip is a comprehensive travel platform accepting multiple cryptocurrencies for hotels, flights, car rentals, and vacation packages. Competitive pricing with instant confirmation for crypto transactions. Simple, user-friendly booking process.</p>
+            <p>The platform offers package deals combining flights, hotels, and activities for exceptional value. Flexible cancellation policies. 24/7 customer support for bookings and changes. Cryptocurrency rewards program for frequent travelers.</p>
+            <h3>Multi-Crypto Flexibility</h3>
+            <p>Supports Bitcoin, Ethereum, and various altcoins depending on your holdings. Real-time cryptocurrency pricing ensures fair value. Instant settlement without bank processing delays. Perfect for crypto enthusiasts planning travel anywhere globally. Book your next adventure on XcelTrip with your preferred cryptocurrency.</p>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhciTTbnNrb24eRHjxDuQLd8MrbH0iveO9Pg&s" alt="Multi-crypto travel" class="modal-image">
+        </div>
+    </div>
+
+    <!-- Signup Modal -->
+    <div id="signupModal" class="modal" onclick="if(event.target === this) { closeModal('signupModal'); window.location.href='signin.html'; }">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('signupModal'); window.location.href='signin.html'">&times;</button>
+            <h2>Join Senior Life Hub</h2>
+            <h3>Get exclusive tax tips & crypto travel deals</h3>
+            <form class="modal-form" onsubmit="handleSignup(event)">
+                <div class="form-group">
+                    <label for="signupEmail">Email Address</label>
+                    <input type="email" id="signupEmail" name="email" required placeholder="you@example.com">
+                </div>
+                <button type="submit" class="form-submit">Create Account</button>
+            </form>
+            <p class="form-signin-link">Already have an account? <a href="signin.html">Sign In</a></p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="terms.html">Terms</a></li>
+                <li><a href="privacy.html">Privacy</a></li>
+            </ul>
+        </nav>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Senior Life Hub. All rights reserved. Helping seniors thrive with practical advice.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Open modal
+        function openModal(id) {
+            const modal = document.getElementById(id);
+            if (modal) {
+                modal.classList.add('active');
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        // Close modal
+        function closeModal(id) {
+            const modal = document.getElementById(id);
+            if (modal) {
+                modal.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            }
+        }
+
+        // Open signup modal
+        function openSignupModal() {
+            openModal('signupModal');
+        }
+
+        // Close modal on Escape key
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                const activeModals = document.querySelectorAll('.modal.active');
+                activeModals.forEach(modal => {
+                    modal.classList.remove('active');
+                    document.body.style.overflow = 'auto';
+                });
+            }
+        });
+
+        // Handle signup form
+        function handleSignup(e) {
+            e.preventDefault();
+            const email = document.getElementById('signupEmail').value;
+            alert(`Thank you for signing up with ${email}! Redirecting to sign in...`);
+            closeModal('signupModal');
+            window.location.href = 'signin.html';
+        }
+
+        // Auto-open signup modal after 35 seconds
+        setTimeout(() => {
+            openSignupModal();
+        }, 35000);
+    </script>
+</body>
+</html>

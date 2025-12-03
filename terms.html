@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Terms and Conditions for Senior Life Hub website">
+    <title>Terms & Conditions - Senior Life Hub</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #1e5a96;
+            --primary-light: #2d7ab4;
+            --secondary: #2d8f5f;
+            --secondary-light: #42a876;
+            --accent: #0891b2;
+            --background: #f8fafb;
+            --text: #1f2937;
+            --text-light: #6b7280;
+            --border: #e5e7eb;
+            --white: #ffffff;
+            --radius: 12px;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            font-size: 16px;
+            line-height: 1.6;
+            color: var(--text);
+            background-color: var(--background);
+        }
+
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            background-color: var(--white);
+            border-bottom: 2px solid var(--border);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            z-index: 100;
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1.25rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .nav-links a {
+            font-size: 1rem;
+            font-weight: 500;
+            color: var(--text);
+            text-decoration: none;
+            padding: 0.5rem 0;
+            border-bottom: 3px solid transparent;
+            transition: all 0.3s ease;
+        }
+
+        .nav-links a:hover,
+        .nav-links a:focus {
+            border-bottom-color: var(--secondary);
+            color: var(--secondary);
+        }
+
+        /* Main Content */
+        main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem 1.25rem 4rem;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+            margin-top: 2rem;
+        }
+
+        h2 {
+            font-size: 1.75rem;
+            color: var(--primary);
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid var(--secondary);
+            padding-bottom: 0.5rem;
+        }
+
+        h3 {
+            font-size: 1.25rem;
+            color: var(--secondary);
+            margin-top: 1.5rem;
+            margin-bottom: 0.75rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+            line-height: 1.8;
+            color: var(--text-light);
+        }
+
+        ul, ol {
+            margin-left: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+            line-height: 1.8;
+            color: var(--text-light);
+        }
+
+        a {
+            color: var(--primary);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        a:hover,
+        a:focus {
+            color: var(--secondary);
+            text-decoration: underline;
+        }
+
+        .last-updated {
+            background-color: var(--white);
+            border-left: 4px solid var(--accent);
+            padding: 1rem;
+            border-radius: 6px;
+            margin-bottom: 2rem;
+            font-size: 0.95rem;
+            color: var(--text-light);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary);
+            color: var(--white);
+            padding: 2rem 1.25rem;
+            margin-top: 4rem;
+            text-align: center;
+        }
+
+        footer nav {
+            justify-content: center;
+            margin-bottom: 1.5rem;
+            padding: 0;
+        }
+
+        footer a {
+            color: var(--white);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        footer a:hover,
+        footer a:focus {
+            color: var(--accent);
+            text-decoration: underline;
+        }
+
+        .footer-bottom {
+            font-size: 0.95rem;
+            opacity: 0.9;
+            margin-top: 1rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+
+            h2 {
+                font-size: 1.5rem;
+            }
+        }
+
+        :focus-visible {
+            outline: 2px solid var(--secondary);
+            outline-offset: 2px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <a href="/" class="logo">🏥 Senior Life Hub</a>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="signin.html">Sign In</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <h1>Terms & Conditions</h1>
+        
+        <div class="last-updated">
+            <strong>Last Updated:</strong> December 3, 2025
+        </div>
+
+        <h2>1. Acceptance of Terms</h2>
+        <p>By accessing and using the Senior Life Hub website, you accept and agree to be bound by the terms and provision of this agreement. If you do not agree to abide by the above, please do not use this service.</p>
+
+        <h2>2. Use License</h2>
+        <p>Permission is granted to temporarily download one copy of the materials (information or software) on Senior Life Hub for personal, non-commercial transitory viewing only. This is the grant of a license, not a transfer of title, and under this license you may not:</p>
+        <ul>
+            <li>Modify or copy the materials</li>
+            <li>Use the materials for any commercial purpose or for any public display</li>
+            <li>Attempt to decompile or reverse engineer any software contained on the website</li>
+            <li>Remove any copyright or other proprietary notations from the materials</li>
+            <li>Transfer the materials to another person or "mirror" the materials on any other server</li>
+            <li>Violate any applicable laws or regulations</li>
+        </ul>
+
+        <h2>3. Disclaimer</h2>
+        <p>The materials on Senior Life Hub are provided on an 'as is' basis. Senior Life Hub makes no warranties, expressed or implied, and hereby disclaims and negates all other warranties including, without limitation, implied warranties or conditions of merchantability, fitness for a particular purpose, or non-infringement of intellectual property or other violation of rights.</p>
+
+        <h2>4. Limitations</h2>
+        <p>In no event shall Senior Life Hub or its suppliers be liable for any damages (including, without limitation, damages for loss of data or profit, or due to business interruption) arising out of the use or inability to use the materials on Senior Life Hub, even if Senior Life Hub or an authorized representative has been notified orally or in writing of the possibility of such damage.</p>
+
+        <h2>5. Accuracy of Materials</h2>
+        <p>The materials appearing on Senior Life Hub could include technical, typographical, or photographic errors. Senior Life Hub does not warrant that any of the materials on its website are accurate, complete, or current. Senior Life Hub may make changes to the materials contained on its website at any time without notice.</p>
+
+        <h2>6. Medical Disclaimer</h2>
+        <p>The information provided on Senior Life Hub is for educational and informational purposes only and should not be construed as medical advice. Always consult with a qualified healthcare professional before making any health-related decisions. Senior Life Hub is not responsible for any adverse effects or consequences resulting from the use of any suggestions, preparations, or procedures described on the website.</p>
+
+        <h2>7. Financial Disclaimer</h2>
+        <p>The financial information and advice provided on Senior Life Hub is for educational purposes only. It is not intended as financial advice or a recommendation to buy or sell any particular security. Always consult with a qualified financial advisor before making investment decisions. Past performance does not guarantee future results.</p>
+
+        <h2>8. Links</h2>
+        <p>Senior Life Hub has not reviewed all of the sites linked to its website and is not responsible for the contents of any such linked site. The inclusion of any link does not imply endorsement by Senior Life Hub of the site. Use of any such linked website is at the user's own risk.</p>
+
+        <h2>9. Modifications</h2>
+        <p>Senior Life Hub may revise these terms of service for its website at any time without notice. By using this website, you are agreeing to be bound by the then current version of these terms of service.</p>
+
+        <h2>10. Governing Law</h2>
+        <p>These terms and conditions are governed by and construed in accordance with the laws of the State of Oregon, and you irrevocably submit to the exclusive jurisdiction of the courts in that location.</p>
+
+        <h2>11. User Conduct</h2>
+        <p>You agree not to post or transmit through this website any unlawful, threatening, abusive, defamatory, obscene, or otherwise objectionable material. You agree not to impersonate any person or entity or misrepresent your affiliation with any person or entity.</p>
+
+        <h2>12. Intellectual Property Rights</h2>
+        <p>All content on Senior Life Hub, including text, graphics, logos, images, and software, is the property of Senior Life Hub or its content suppliers and is protected by international copyright laws. You may not reproduce, distribute, or transmit any content without our prior written permission.</p>
+
+        <h2>13. User Accounts</h2>
+        <p>If you create an account on Senior Life Hub, you are responsible for maintaining the confidentiality of your account information and password. You agree to accept responsibility for all activities that occur under your account. You must notify us immediately of any unauthorized use of your account.</p>
+
+        <h2>14. Limitation of Liability</h2>
+        <p>In no event shall Senior Life Hub, its directors, employees, or agents be liable to you for any indirect, incidental, special, consequential, or punitive damages resulting from your use of or inability to use the website or materials, even if we have been advised of the possibility of such damages.</p>
+
+        <h2>15. Contact Information</h2>
+        <p>If you have any questions about these Terms & Conditions, please contact us at:</p>
+        <ul>
+            <li>Email: <a href="mailto:legal@seniorlifehub.com">legal@seniorlifehub.com</a></li>
+            <li>Phone: <a href="tel:+1-800-SENIORS">1-800-SENIORS</a></li>
+            <li>Address: 123 Wellness Avenue, Portland, OR 97214</li>
+        </ul>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="terms.html">Terms</a></li>
+                <li><a href="privacy.html">Privacy</a></li>
+            </ul>
+        </nav>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Senior Life Hub. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Privacy Policy for Senior Life Hub - GDPR compliant data protection">
+    <title>Privacy Policy - Senior Life Hub</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #1e5a96;
+            --primary-light: #2d7ab4;
+            --secondary: #2d8f5f;
+            --secondary-light: #42a876;
+            --accent: #0891b2;
+            --background: #f8fafb;
+            --text: #1f2937;
+            --text-light: #6b7280;
+            --border: #e5e7eb;
+            --white: #ffffff;
+            --radius: 12px;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            font-size: 16px;
+            line-height: 1.6;
+            color: var(--text);
+            background-color: var(--background);
+        }
+
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            background-color: var(--white);
+            border-bottom: 2px solid var(--border);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            z-index: 100;
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1.25rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .nav-links a {
+            font-size: 1rem;
+            font-weight: 500;
+            color: var(--text);
+            text-decoration: none;
+            padding: 0.5rem 0;
+            border-bottom: 3px solid transparent;
+            transition: all 0.3s ease;
+        }
+
+        .nav-links a:hover,
+        .nav-links a:focus {
+            border-bottom-color: var(--secondary);
+            color: var(--secondary);
+        }
+
+        /* Main Content */
+        main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem 1.25rem 4rem;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+            margin-top: 2rem;
+        }
+
+        h2 {
+            font-size: 1.75rem;
+            color: var(--primary);
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid var(--secondary);
+            padding-bottom: 0.5rem;
+        }
+
+        h3 {
+            font-size: 1.25rem;
+            color: var(--secondary);
+            margin-top: 1.5rem;
+            margin-bottom: 0.75rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+            line-height: 1.8;
+            color: var(--text-light);
+        }
+
+        ul, ol {
+            margin-left: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+            line-height: 1.8;
+            color: var(--text-light);
+        }
+
+        a {
+            color: var(--primary);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        a:hover,
+        a:focus {
+            color: var(--secondary);
+            text-decoration: underline;
+        }
+
+        .last-updated {
+            background-color: var(--white);
+            border-left: 4px solid var(--accent);
+            padding: 1rem;
+            border-radius: 6px;
+            margin-bottom: 2rem;
+            font-size: 0.95rem;
+            color: var(--text-light);
+        }
+
+        .highlight {
+            background-color: #fff3cd;
+            padding: 1rem;
+            border-radius: 6px;
+            margin: 1rem 0;
+            border-left: 4px solid #ffc107;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary);
+            color: var(--white);
+            padding: 2rem 1.25rem;
+            margin-top: 4rem;
+            text-align: center;
+        }
+
+        footer nav {
+            justify-content: center;
+            margin-bottom: 1.5rem;
+            padding: 0;
+        }
+
+        footer a {
+            color: var(--white);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        footer a:hover,
+        footer a:focus {
+            color: var(--accent);
+            text-decoration: underline;
+        }
+
+        .footer-bottom {
+            font-size: 0.95rem;
+            opacity: 0.9;
+            margin-top: 1rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+
+            h2 {
+                font-size: 1.5rem;
+            }
+        }
+
+        :focus-visible {
+            outline: 2px solid var(--secondary);
+            outline-offset: 2px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <a href="/" class="logo">🏥 Senior Life Hub</a>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="signin.html">Sign In</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <h1>Privacy Policy</h1>
+        
+        <div class="last-updated">
+            <strong>Last Updated:</strong> December 3, 2025
+        </div>
+
+        <h2>1. Introduction</h2>
+        <p>Senior Life Hub ("we," "us," "our," or "Company") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website and use our services.</p>
+
+        <h2>2. Information We Collect</h2>
+        
+        <h3>2.1 Information You Provide Directly</h3>
+        <p>We collect information you voluntarily provide when you:</p>
+        <ul>
+            <li>Create an account or sign up for our newsletter</li>
+            <li>Fill out contact forms or surveys</li>
+            <li>Subscribe to our services</li>
+            <li>Communicate with us via email or phone</li>
+            <li>Make purchases or transactions</li>
+        </ul>
+        <p>This information may include your name, email address, phone number, postal address, age, health interests, and any other information you choose to provide.</p>
+
+        <h3>2.2 Automatically Collected Information</h3>
+        <p>When you visit our website, we automatically collect certain information about your device and browsing activity, including:</p>
+        <ul>
+            <li>IP address and device identifiers</li>
+            <li>Browser type and version</li>
+            <li>Operating system</li>
+            <li>Pages visited and time spent on each page</li>
+            <li>Referring website or search terms</li>
+            <li>Device type and screen resolution</li>
+        </ul>
+
+        <h3>2.3 Cookies and Tracking Technologies</h3>
+        <p>We use cookies, web beacons, and similar tracking technologies to enhance your experience, remember your preferences, and understand how you use our website. You can control cookie settings through your browser preferences.</p>
+
+        <h2>3. How We Use Your Information</h2>
+        <p>We use the information we collect for the following purposes:</p>
+        <ul>
+            <li>Providing and improving our services and website</li>
+            <li>Personalizing your experience and content recommendations</li>
+            <li>Sending newsletters, updates, and promotional materials (with your consent)</li>
+            <li>Responding to your inquiries and customer service requests</li>
+            <li>Analyzing website usage and trends to improve functionality</li>
+            <li>Detecting and preventing fraud or security issues</li>
+            <li>Complying with legal obligations and enforcing our terms</li>
+            <li>Conducting research and surveys to improve our services</li>
+        </ul>
+
+        <h2>4. Data Sharing and Disclosure</h2>
+        
+        <h3>4.1 Third-Party Service Providers</h3>
+        <p>We may share your information with trusted third-party service providers who assist us in operating our website and conducting our business, including:</p>
+        <ul>
+            <li>Email service providers for newsletters and communications</li>
+            <li>Payment processors for transactions</li>
+            <li>Analytics providers to understand website usage</li>
+            <li>Hosting providers for website infrastructure</li>
+        </ul>
+        <p>These service providers are contractually obligated to use your information only as necessary to provide services to us and are required to maintain the confidentiality of your information.</p>
+
+        <h3>4.2 Legal Requirements</h3>
+        <p>We may disclose your information when required by law or when we believe in good faith that disclosure is necessary to:</p>
+        <ul>
+            <li>Comply with applicable laws, regulations, or legal processes</li>
+            <li>Enforce our Terms & Conditions</li>
+            <li>Protect the safety, rights, and property of Senior Life Hub, our users, or the public</li>
+            <li>Prevent or investigate possible wrongdoing</li>
+        </ul>
+
+        <h3>4.3 Business Transfers</h3>
+        <p>If Senior Life Hub is involved in a merger, acquisition, bankruptcy, or sale of assets, your information may be transferred as part of that transaction. We will provide notice before your information becomes subject to a different privacy policy.</p>
+
+        <h2>5. Data Security</h2>
+        <p>We implement comprehensive security measures to protect your personal information from unauthorized access, alteration, disclosure, or destruction. These measures include:</p>
+        <ul>
+            <li>SSL/TLS encryption for data transmission</li>
+            <li>Secure password storage using industry-standard hashing</li>
+            <li>Regular security audits and vulnerability assessments</li>
+            <li>Access controls limiting employee access to personal data</li>
+            <li>Firewalls and intrusion detection systems</li>
+        </ul>
+        <p>However, no method of transmission over the internet is 100% secure. While we strive to protect your information, we cannot guarantee absolute security.</p>
+
+        <h2>6. Your Privacy Rights</h2>
+        
+        <h3>6.1 GDPR Rights (European Users)</h3>
+        <p>If you are located in the European Union, you have the following rights under the General Data Protection Regulation (GDPR):</p>
+        <ul>
+            <li><strong>Right to Access:</strong> You can request a copy of the personal data we hold about you</li>
+            <li><strong>Right to Rectification:</strong> You can request correction of inaccurate or incomplete data</li>
+            <li><strong>Right to Erasure:</strong> You can request deletion of your personal data ("right to be forgotten")</li>
+            <li><strong>Right to Restrict Processing:</strong> You can request limitation of how we use your data</li>
+            <li><strong>Right to Data Portability:</strong> You can request your data in a portable format</li>
+            <li><strong>Right to Object:</strong> You can object to certain processing of your data</li>
+            <li><strong>Right to Withdraw Consent:</strong> You can withdraw consent for data processing at any time</li>
+        </ul>
+
+        <h3>6.2 CCPA Rights (California Users)</h3>
+        <p>If you are a California resident, you have rights under the California Consumer Privacy Act (CCPA), including:</p>
+        <ul>
+            <li>Right to know what personal information is collected, used, and shared</li>
+            <li>Right to delete personal information collected from you</li>
+            <li>Right to opt-out of the sale or sharing of your personal information</li>
+            <li>Right to non-discrimination for exercising your CCPA rights</li>
+        </ul>
+
+        <h3>6.3 Exercising Your Rights</h3>
+        <p>To exercise any of these rights, please contact us at <a href="mailto:privacy@seniorlifehub.com">privacy@seniorlifehub.com</a> or call <a href="tel:+1-800-SENIORS">1-800-SENIORS</a>. We will respond to your request within 30 days or as required by applicable law.</p>
+
+        <h2>7. Cookies and Tracking</h2>
+        <p>Our website uses cookies to enhance your experience. Types of cookies we use include:</p>
+        <ul>
+            <li><strong>Essential Cookies:</strong> Required for website functionality</li>
+            <li><strong>Performance Cookies:</strong> Help us understand how you use our website</li>
+            <li><strong>Functional Cookies:</strong> Remember your preferences and settings</li>
+            <li><strong>Marketing Cookies:</strong> Used for targeted advertising (with consent)</li>
+        </ul>
+        <p>You can control cookies through your browser settings. Disabling cookies may affect website functionality.</p>
+
+        <h2>8. Third-Party Links</h2>
+        <p>Our website may contain links to third-party websites. We are not responsible for the privacy practices of external sites. We encourage you to review the privacy policies of any third-party websites before providing your information.</p>
+
+        <h2>9. Children's Privacy</h2>
+        <p>Senior Life Hub is designed for adults 50 and older. We do not knowingly collect personal information from children under 13. If we become aware that we have collected information from a child under 13, we will delete such information immediately.</p>
+
+        <h2>10. Data Retention</h2>
+        <p>We retain your personal information for as long as necessary to provide our services and fulfill the purposes outlined in this Privacy Policy. You can request deletion of your data at any time, subject to legal retention requirements.</p>
+
+        <h2>11. International Data Transfers</h2>
+        <p>If you are located outside the United States, your information may be transferred to, stored in, and processed in the United States or other countries. By using our website, you consent to such transfers. We implement appropriate safeguards to protect your information during international transfers.</p>
+
+        <h2>12. Changes to This Privacy Policy</h2>
+        <p>We may update this Privacy Policy periodically to reflect changes in our practices, technology, legal requirements, or other factors. We will notify you of material changes by posting the updated policy on our website and updating the "Last Updated" date. Your continued use of our website following such notification constitutes your acceptance of the updated Privacy Policy.</p>
+
+        <div class="highlight">
+            <strong>Important:</strong> We recommend reviewing this Privacy Policy regularly to stay informed about how we protect your information.
+        </div>
+
+        <h2>13. Contact Us</h2>
+        <p>If you have questions about this Privacy Policy, our privacy practices, or wish to exercise your privacy rights, please contact us:</p>
+        <ul>
+            <li><strong>Email:</strong> <a href="mailto:privacy@seniorlifehub.com">privacy@seniorlifehub.com</a></li>
+            <li><strong>Phone:</strong> <a href="tel:+1-800-SENIORS">1-800-SENIORS</a></li>
+            <li><strong>Mailing Address:</strong> Senior Life Hub, 123 Wellness Avenue, Portland, OR 97214</li>
+            <li><strong>Data Protection Officer:</strong> <a href="mailto:dpo@seniorlifehub.com">dpo@seniorlifehub.com</a></li>
+        </ul>
+
+        <h2>14. GDPR Data Protection Officer</h2>
+        <p>For European users, our Data Protection Officer is available to address any privacy concerns and assist with GDPR compliance matters. You can contact our DPO at <a href="mailto:dpo@seniorlifehub.com">dpo@seniorlifehub.com</a>.</p>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="terms.html">Terms</a></li>
+                <li><a href="privacy.html">Privacy</a></li>
+            </ul>
+        </nav>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Senior Life Hub. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

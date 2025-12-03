@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About Senior Life Hub - helping seniors thrive with practical advice on heart health, retirement, and travel">
+    <title>About Us - Senior Life Hub</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #1e5a96;
+            --primary-light: #2d7ab4;
+            --secondary: #2d8f5f;
+            --secondary-light: #42a876;
+            --accent: #0891b2;
+            --background: #f8fafb;
+            --text: #1f2937;
+            --text-light: #6b7280;
+            --border: #e5e7eb;
+            --white: #ffffff;
+            --radius: 12px;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            font-size: 16px;
+            line-height: 1.6;
+            color: var(--text);
+            background-color: var(--background);
+        }
+
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border: 0;
+        }
+
+        /* Header */
+        header {
+            position: sticky;
+            top: 0;
+            background-color: var(--white);
+            border-bottom: 2px solid var(--border);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            z-index: 100;
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1.25rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .nav-links a {
+            font-size: 1rem;
+            font-weight: 500;
+            color: var(--text);
+            text-decoration: none;
+            padding: 0.5rem 0;
+            border-bottom: 3px solid transparent;
+            transition: all 0.3s ease;
+        }
+
+        .nav-links a:hover,
+        .nav-links a:focus {
+            border-bottom-color: var(--secondary);
+            color: var(--secondary);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+            color: var(--white);
+            padding: 4rem 1.25rem;
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            line-height: 1.6;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* Main Content */
+        main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.25rem;
+        }
+
+        section {
+            margin-bottom: 3rem;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+
+        .mission-statement {
+            background-color: var(--white);
+            border-left: 4px solid var(--secondary);
+            padding: 2rem;
+            border-radius: var(--radius);
+            margin-bottom: 3rem;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        }
+
+        .mission-statement h2 {
+            color: var(--secondary);
+            font-size: 1.75rem;
+            margin-bottom: 1rem;
+        }
+
+        .mission-statement p {
+            font-size: 1.125rem;
+            line-height: 1.8;
+            color: var(--text-light);
+        }
+
+        /* Team Grid */
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .team-member {
+            background-color: var(--white);
+            border: 2px solid var(--border);
+            border-radius: var(--radius);
+            padding: 2rem;
+            text-align: center;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        }
+
+        .team-member:hover,
+        .team-member:focus-within {
+            border-color: var(--secondary);
+            box-shadow: 0 8px 20px rgba(45, 143, 95, 0.15);
+        }
+
+        .team-member img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 1rem;
+            border: 3px solid var(--secondary);
+        }
+
+        .team-member h3 {
+            font-size: 1.25rem;
+            color: var(--primary);
+            margin-bottom: 0.25rem;
+        }
+
+        .team-member .role {
+            font-size: 1rem;
+            color: var(--secondary);
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .team-member p {
+            font-size: 1rem;
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+
+        /* Values Section */
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .value-card {
+            background-color: var(--white);
+            border: 2px solid var(--accent);
+            border-radius: var(--radius);
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        }
+
+        .value-card h3 {
+            font-size: 1.5rem;
+            color: var(--accent);
+            margin-bottom: 1rem;
+        }
+
+        .value-card p {
+            color: var(--text-light);
+            line-height: 1.6;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary);
+            color: var(--white);
+            padding: 2rem 1.25rem;
+            margin-top: 4rem;
+            text-align: center;
+        }
+
+        footer nav {
+            justify-content: center;
+            margin-bottom: 1.5rem;
+            padding: 0;
+        }
+
+        footer a {
+            color: var(--white);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        footer a:hover,
+        footer a:focus {
+            color: var(--accent);
+            text-decoration: underline;
+        }
+
+        .footer-bottom {
+            font-size: 0.95rem;
+            opacity: 0.9;
+            margin-top: 1rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero p {
+                font-size: 1.1rem;
+            }
+
+            .section-title {
+                font-size: 1.75rem;
+            }
+
+            .team-grid,
+            .values-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        :focus-visible {
+            outline: 2px solid var(--secondary);
+            outline-offset: 2px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <a href="/" class="logo">🏥 Senior Life Hub</a>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="signin.html">Sign In</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>About Senior Life Hub</h1>
+        <p>Empowering seniors with practical, accessible advice for a healthier, more fulfilling life</p>
+    </section>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Mission Statement -->
+        <section class="mission-statement">
+            <h2>Our Mission</h2>
+            <p>Senior Life Hub is dedicated to helping adults 50 and older thrive with comprehensive, accessible information on heart health, retirement finances, travel adventures, fitness, hobbies, and modern financial technologies like cryptocurrency. We believe every senior deserves practical, easy-to-understand guidance tailored to their unique needs and interests.</p>
+        </section>
+
+        <!-- Our Values -->
+        <section>
+            <h2 class="section-title">Our Core Values</h2>
+            <div class="values-grid">
+                <div class="value-card">
+                    <h3>🎯 Practical</h3>
+                    <p>Real-world advice and solutions you can implement immediately to improve your health and financial well-being.</p>
+                </div>
+                <div class="value-card">
+                    <h3>♿ Accessible</h3>
+                    <p>Clear communication with large, readable fonts and straightforward language—no jargon or confusing terminology.</p>
+                </div>
+                <div class="value-card">
+                    <h3>🔒 Trustworthy</h3>
+                    <p>Evidence-based information from reputable sources, always with your interests and safety in mind.</p>
+                </div>
+                <div class="value-card">
+                    <h3>🌟 Empowering</h3>
+                    <p>Knowledge and resources that help you make informed decisions about your health, finances, and lifestyle.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Team -->
+        <section>
+            <h2 class="section-title">Meet Our Team</h2>
+            <div class="team-grid">
+                <div class="team-member">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=120&h=120&fit=crop" alt="Dr. Sarah Mitchell, Cardiologist">
+                    <h3>Dr. Sarah Mitchell</h3>
+                    <div class="role">Cardiologist & Health Director</div>
+                    <p>Board-certified cardiologist with 20+ years experience in senior heart health. Passionate about preventive care and helping seniors maintain active lifestyles.</p>
+                </div>
+                <div class="team-member">
+                    <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=120&h=120&fit=crop" alt="James Chen, Financial Advisor">
+                    <h3>James Chen</h3>
+                    <div class="role">Retirement Financial Advisor</div>
+                    <p>Certified Financial Planner specializing in retirement income planning and tax optimization for seniors. Committed to making financial planning accessible.</p>
+                </div>
+                <div class="team-member">
+                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=120&h=120&fit=crop" alt="Patricia Rodriguez, Travel Expert">
+                    <h3>Patricia Rodriguez</h3>
+                    <div class="role">Senior Travel Specialist</div>
+                    <p>Seasoned traveler with expertise in accessible travel for seniors. Has visited 75+ countries and loves helping seniors explore the world.</p>
+                </div>
+                <div class="team-member">
+                    <img src="https://images.unsplash.com/photo-1507539802912-b0f45c0b9f0e?w=120&h=120&fit=crop" alt="Michael Thompson, Fitness Coach">
+                    <h3>Michael Thompson</h3>
+                    <div class="role">Senior Fitness Coach</div>
+                    <p>Certified personal trainer specializing in senior fitness and mobility. Believes fitness is never too late to start at any age.</p>
+                </div>
+                <div class="team-member">
+                    <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=120&h=120&fit=crop" alt="Angela Park, Photographer">
+                    <h3>Angela Park</h3>
+                    <div class="role">Photography Educator</div>
+                    <p>Professional photographer and educator passionate about helping seniors discover the joy of photography. Regular speaker at senior centers.</p>
+                </div>
+                <div class="team-member">
+                    <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=120&h=120&fit=crop" alt="David Kumar, Tech Advisor">
+                    <h3>David Kumar</h3>
+                    <div class="role">Technology & Crypto Advisor</div>
+                    <p>Technology expert demystifying modern financial technology for seniors. Passionate about making crypto-travel accessible and safe.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us -->
+        <section>
+            <h2 class="section-title">Why Choose Senior Life Hub</h2>
+            <div style="background-color: var(--white); border-radius: var(--radius); padding: 2rem; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);">
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem;">
+                    <div>
+                        <h3 style="font-size: 1.25rem; color: var(--secondary); margin-bottom: 0.5rem;">📱 Accessible Design</h3>
+                        <p style="color: var(--text-light);">Large fonts (minimum 16px), high contrast colors, and simple navigation designed specifically for seniors and users with vision needs.</p>
+                    </div>
+                    <div>
+                        <h3 style="font-size: 1.25rem; color: var(--secondary); margin-bottom: 0.5rem;">🎓 Expert Knowledge</h3>
+                        <p style="color: var(--text-light);">Information sourced from medical professionals, financial experts, and real-world practitioners with decades of experience.</p>
+                    </div>
+                    <div>
+                        <h3 style="font-size: 1.25rem; color: var(--secondary); margin-bottom: 0.5rem;">🛡️ Your Privacy</h3>
+                        <p style="color: var(--text-light);">We respect your privacy and comply with GDPR, CCPA, and all applicable data protection regulations. Your trust is paramount.</p>
+                    </div>
+                    <div>
+                        <h3 style="font-size: 1.25rem; color: var(--secondary); margin-bottom: 0.5rem;">🌍 Community-Focused</h3>
+                        <p style="color: var(--text-light);">Connect with thousands of seniors sharing similar interests, challenges, and life experiences through our community platform.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="terms.html">Terms</a></li>
+                <li><a href="privacy.html">Privacy</a></li>
+            </ul>
+        </nav>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Senior Life Hub. All rights reserved. Helping seniors thrive with practical advice.</p>
+        </div>
+    </footer>
+</body>
+</html>
